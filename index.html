@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Firebase Auth</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h2>Firebase Authentication</h2>
+
+    <!-- Auth Form -->
+    <div id="auth-box">
+      <input type="email" id="email" placeholder="Email" required/>
+      <input type="password" id="password" placeholder="Password"  required />
+
+      <button id="signupBtn">Sign Up</button>
+      <button id="loginBtn">Login</button>
+
+      <p id="message"></p>
+    </div>
+
+    <!-- Dashboard -->
+  <div id="dashboard" class="hidden">
+    <h3>Welcome!</h3>
+    <p id="user-email"></p>
+    <button id="logoutBtn">Logout</button>
+
+    <hr>
+
+    <!-- BLOG SECTION -->
+    <h3>Create Blog</h3>
+    <input type="text" id="title" placeholder="Blog Title">
+    <textarea id="content" placeholder="Blog Content"></textarea>
+    <input type="file" id="image">
+    <button id="addBlog">Add Blog</button>
+
+    <h3>All Blogs</h3>
+    <div id="blogList"></div>
+ 
+
+      
+</div>
+
+
+
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
